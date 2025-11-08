@@ -1,0 +1,54 @@
+=== CORS Configuration for Laravel ===
+
+After starting your Laravel server, you need to configure CORS to allow requests from React.
+
+OPTION 1: Quick Fix - Add to bootstrap/app.php
+==========================================
+
+Open: laravel-app/bootstrap/app.php
+
+Add this code before the return statement:
+
+```php
+->withMiddleware(function (Middleware $middleware) {
+    $middleware->api(prepend: [
+        \Illuminate\Http\Middleware\HandleCors::class,
+    ]);
+})
+```
+
+
+OPTION 2: Update config/cors.php
+=================================
+
+Open: laravel-app/config/cors.php
+
+Update these settings:
+
+```php
+'paths' => ['api/*', 'sanctum/csrf-cookie'],
+
+'allowed_methods' => ['*'],
+
+'allowed_origins' => ['http://localhost:3000'],
+
+'allowed_headers' => ['*'],
+
+'exposed_headers' => [],
+
+'max_age' => 0,
+
+'supports_credentials' => true,
+```
+
+
+OPTION 3: Install Laravel CORS Package (Recommended)
+====================================================
+
+If the above don't work, install the CORS package:
+
+1. Open command prompt in backend-api/laravel-app
+2. Run: composer require fruitcake/laravel-cors
+3. The package will auto-configure
+
+That's it! Your React app at localhost:3000 will be able to make requests to Laravel at localhost:8000.

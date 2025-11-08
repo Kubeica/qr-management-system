@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Project/qr-system/**)",
+      "Bash(npm start)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(php artisan tinker:*)",
+      "Bash(php:*)",
+      "Bash(check-users.bat)",
+      "Bash(cmd //c check-users.bat)",
+      "Bash(curl:*)",
+      "Bash(netsh advfirewall firewall add rule:*)",
+      "Bash(ipconfig:*)",
+      "Bash(composer show:*)",
+      "Bash(where:*)",
+      "Bash(openssl req:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

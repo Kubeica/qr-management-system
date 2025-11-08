@@ -1,0 +1,62 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+/android
+
+# environment files - NEVER commit these!
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+
+# Laravel backend
+/backend-api/laravel-app/vendor
+/backend-api/laravel-app/node_modules
+/backend-api/laravel-app/.env
+/backend-api/laravel-app/storage/*.key
+/backend-api/laravel-app/storage/logs
+/backend-api/laravel-app/storage/framework/cache
+/backend-api/laravel-app/storage/framework/sessions
+/backend-api/laravel-app/storage/framework/views
+/backend-api/laravel-app/bootstrap/cache
+
+# SSL certificates
+/ssl
+*.pem
+*.key
+*.crt
+
+# IDE
+/.idea
+/.vscode
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Temporary files
+nul
+*.tmp
+
+# Archived/backup files (not for GitHub)
+/.archived-windows-scripts

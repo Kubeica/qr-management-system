@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan serve:*)",
+      "Bash(http-server:*)",
+      "Bash(composer require:*)",
+      "Bash(php artisan:*)",
+      "Bash(npm start)",
+      "Bash(taskkill:*)",
+      "Bash(npm install:*)",
+      "Bash(npx cap init \"QR Management System\" \"com.qrsystem.app\" --web-dir=build)",
+      "Bash(npm run build:*)",
+      "Bash(npx cap:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
